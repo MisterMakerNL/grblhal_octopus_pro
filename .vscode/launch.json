@@ -12,35 +12,35 @@
             "type": "platformio-debug",
             "request": "launch",
             "name": "PIO Debug",
-            "executable": "/home/rogerio/voron/grblhal/STM32F4xx/.pio/build/btt_octopus_pro_f429_tmc5160/firmware.elf",
-            "projectEnvName": "btt_octopus_pro_f429_tmc5160",
-            "toolchainBinDir": "/home/rogerio/.platformio/packages/toolchain-gccarmnoneeabi@1.70201.0/bin",
+            "executable": "c:/github repros/grblhal_octopus_pro/.pio/build/btt_skr_pro_1_1/firmware.elf",
+            "projectEnvName": "btt_skr_pro_1_1",
+            "toolchainBinDir": "C:/Users/marij/.platformio/packages/toolchain-gccarmnoneeabi@1.70201.0/bin",
             "internalConsoleOptions": "openOnSessionStart",
-            "svdPath": "/home/rogerio/.platformio/platforms/ststm32/misc/svd/STM32F429x.svd",
+            "svdPath": "C:/Users/marij/.platformio/platforms/ststm32/misc/svd/STM32F40x.svd",
             "preLaunchTask": {
                 "type": "PlatformIO",
-                "task": "Pre-Debug (btt_octopus_pro_f429_tmc5160)"
+                "task": "Pre-Debug"
             }
         },
         {
             "type": "platformio-debug",
             "request": "launch",
             "name": "PIO Debug (skip Pre-Debug)",
-            "executable": "/home/rogerio/voron/grblhal/STM32F4xx/.pio/build/btt_octopus_pro_f429_tmc5160/firmware.elf",
-            "projectEnvName": "btt_octopus_pro_f429_tmc5160",
-            "toolchainBinDir": "/home/rogerio/.platformio/packages/toolchain-gccarmnoneeabi@1.70201.0/bin",
+            "executable": "c:/github repros/grblhal_octopus_pro/.pio/build/btt_skr_pro_1_1/firmware.elf",
+            "projectEnvName": "btt_skr_pro_1_1",
+            "toolchainBinDir": "C:/Users/marij/.platformio/packages/toolchain-gccarmnoneeabi@1.70201.0/bin",
             "internalConsoleOptions": "openOnSessionStart",
-            "svdPath": "/home/rogerio/.platformio/platforms/ststm32/misc/svd/STM32F429x.svd"
+            "svdPath": "C:/Users/marij/.platformio/platforms/ststm32/misc/svd/STM32F40x.svd"
         },
         {
             "type": "platformio-debug",
             "request": "launch",
             "name": "PIO Debug (without uploading)",
-            "executable": "/home/rogerio/voron/grblhal/STM32F4xx/.pio/build/btt_octopus_pro_f429_tmc5160/firmware.elf",
-            "projectEnvName": "btt_octopus_pro_f429_tmc5160",
-            "toolchainBinDir": "/home/rogerio/.platformio/packages/toolchain-gccarmnoneeabi@1.70201.0/bin",
+            "executable": "c:/github repros/grblhal_octopus_pro/.pio/build/btt_skr_pro_1_1/firmware.elf",
+            "projectEnvName": "btt_skr_pro_1_1",
+            "toolchainBinDir": "C:/Users/marij/.platformio/packages/toolchain-gccarmnoneeabi@1.70201.0/bin",
             "internalConsoleOptions": "openOnSessionStart",
-            "svdPath": "/home/rogerio/.platformio/platforms/ststm32/misc/svd/STM32F429x.svd",
+            "svdPath": "C:/Users/marij/.platformio/platforms/ststm32/misc/svd/STM32F40x.svd",
             "loadMode": "manual"
         }
     ]
