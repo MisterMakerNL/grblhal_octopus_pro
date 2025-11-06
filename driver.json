@@ -301,6 +301,29 @@
         "HSE_VALUE": 12000000
       }
     },
+        {
+      "name": "BTT Octopus Pro F429",
+      "symbol": "BOARD_BTT_OCTOPUS_PRO_F429",
+      "URL": "https://github.com/bigtreetech/BIGTREETECH-OCTOPUS-Pro",
+      "MAP": "boards/btt_octopus_pro_f429_map.h",
+      "caps": {
+        "axes": 8,
+        "serial_ports": 2,
+        "auto_square": 0,
+        "safety_door": 0,
+        "eeprom": 256,
+        "fram": 0,
+        "sdcard": 1,
+        "rgb_out": 1,
+        "trinamic_uart_n": 1,
+        "pio_board": "btt_octopus_pro_f429",
+        "ldscript": "STM32F429VGTX_FLASH.ld"
+      },
+      "symbols": {
+          "STM32F429xx": "",
+          "HSE_VALUE": 12000000
+      }
+    },
     {
       "name": "BTT Octopus Pro 1.1 F446 (32K Bootloader)",
       "symbol": "BOARD_BTT_OCTOPUS_PRO",
@@ -702,7 +725,7 @@
         "ganged_axes": 0,
         "safety_door": 0,
         "pio_board": "nucleo_f411re",
-        "ldscript": "STM32F411CEUX_FLASH.ld"    
+        "ldscript": "STM32F411CEUX_FLASH.ld"
       },
       "symbols": {
           "STM32F411xE": "",
@@ -720,7 +743,7 @@
         "ganged_axes": 0,
         "safety_door": 0,
         "pio_board": "nucleo_f446re",
-        "ldscript": "STM32F446RETX_FLASH.ld"    
+        "ldscript": "STM32F446RETX_FLASH.ld"
       },
       "symbols": {
           "STM32F446xx": "",
